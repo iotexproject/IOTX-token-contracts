@@ -2,7 +2,7 @@
 
 The IOTX token contract is an ERC20-compatible token that is designed to be “pausable”, which means that we can pause transfers in case of a major security vulnerability or attack.
 
-Security of users’ funds is our top priority. We welcome everyone to participate in this bug bounty program and contribute to the success of IoTeX! More details: https://medium.com/@iotex/bug-bounty-program-iotx-token-contract-c414013fa46e
+Security of users’ funds is our top priority. The 2018 bug bounty program for this contract has ended, and IoTeX does not currently pay for reports. To report a vulnerability in this contract, please use the [iotex-core private reporting form](https://github.com/iotexproject/iotex-core/security/advisories/new) and name this repository in the title.
 
 
 ## Development
